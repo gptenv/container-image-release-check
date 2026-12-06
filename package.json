@@ -1,9 +1,12 @@
 {
   "name": "container-image-release-check",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": false,
   "type": "module",
-  "scripts": { "test": "node --test", "build": "wrangler deploy --dry-run --outdir dist" },
+  "scripts": {
+    "test": "node --test",
+    "build": "wrangler deploy --dry-run --outdir dist"
+  },
   "dependencies": {
     "@x402/core": "2.30.0",
     "@x402/evm": "2.30.0",
@@ -12,5 +15,7 @@
     "hono": "4.13.23",
     "zod": "4.6.6"
   },
-  "devDependencies": { "wrangler": "4.171.0" }
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
 }
