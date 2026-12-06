@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "container-image-release-check",
+  "main": "oci-worker.mjs",
+  "compatibility_date": "2026-11-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "keep_vars": true,
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "vars": { "PAY_TO": "0x8CDcbCAC0453b1e94aFf0DDB552d409fea6b7F9F" },
+  "rules": [{ "type": "Text", "globs": ["**/*.sh"], "fallthrough": false }]
+}
